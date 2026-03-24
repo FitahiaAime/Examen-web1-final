@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+.font-playfair {
+  font-family: "Playfair Display", serif;
+}
+
+.font-dmsans {
+  font-family: "DM Sans", sans-serif;
+}
